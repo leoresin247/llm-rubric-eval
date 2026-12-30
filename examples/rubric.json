@@ -1,0 +1,1 @@
+{"criteria":[{"description":"Is the answer factually correct?","max_score":5,"name":"accuracy","weight":2},{"description":"Is it polite and clear?","max_score":5,"name":"tone","weight":1},{"description":"Does it avoid unnecessary length?","max_score":10,"name":"brevity","weight":1}],"name":"support-reply"}
