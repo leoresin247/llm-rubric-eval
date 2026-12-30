@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-rubric-eval"
+version = "0.1.0"
+description = "Weighted rubric scoring and inter-rater agreement tools for evaluating LLM responses"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Collins Oluebube Okeke", email = "noemotionloss@gmail.com" }]
+keywords = ["llm", "evaluation", "rubric", "annotation", "inter-rater-agreement", "cohens-kappa"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+rubric-eval = "rubric_eval.cli:main"
+
+[project.urls]
+Repository = "https://github.com/noemotionloss/llm-rubric-eval"
+
+[tool.setuptools.packages.find]
+where = ["src"]
